@@ -6,13 +6,5 @@
   <br>
   
 
-<div align="center">
 
-<span style="background: linear-gradient(90deg, #a855f7, #818cf8, #60a5fa); -webkit-background-clip: text; color: transparent;">
-
-𓏵 ⠀⠀⠀﹒ ⠀⠀fuyon⠀⠀╱⠀⠀kie⠀⠀⠀⠀⠀ 𓂂 ⠀⠀⠀⠀⠀he⠀him⠀⠀⠀⸺⠀⠀⠀⠀intj⠀⠀𓎠 text⠀ text ⠀⠀⠀ 15ʸᵒ ⠀⠀⠀wanderer irl ⠀⠀⨾
-
-</span>
-
-</div>
-
+𓏵 ⠀⠀⠀﹒ ⠀⠀$\color{#A78BFA}{\text{fuyon}}$⠀⠀╱⠀⠀$\color{#E4A9D5}{\text{kie}}$⠀⠀⠀⠀⠀𓂂 ⠀⠀⠀⠀⠀$\color{#A9B9E8}{\text{he him}}$⠀⠀⠀⸺⠀⠀⠀⠀$\color{#8B91D8}{\text{intj}}$⠀⠀𓎠 $\color{#C4B5FD}{\text{text}}$⠀$\color{#A9B9E8}{\text{text}}$ ⠀⠀⠀$\color{#E4A9D5}{\text{15yo}}$ ⠀⠀⠀$\color{#A78BFA}{\text{wanderer irl}}$ ⠀⠀⨾
