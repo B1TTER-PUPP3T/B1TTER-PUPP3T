@@ -45,4 +45,8 @@ $$
 ⠀⠀
 <a href="#projects">𓆩 PROJECTS 𓆪</a>
 
+<div align="center">
 
+<img src="./4a5qdf.png" width="100%">
+
+<br>
