@@ -45,6 +45,19 @@ $$
 ⠀⠀
 <a href="#projects">𓆩 PROJECTS 𓆪</a>
 
+<br>
+
+$$
+\color{#A78BFA}{\text{you}}
+\quad
+\color{#E4A9D5}{\text{drive}}
+\quad
+\color{#A9B9E8}{\text{me}}
+\quad
+\color{#8B91D8}{\text{crazy}}
+$$
+
+
 <div align="center">
 
 <img src="./4a5qdf.png" width="100%">
