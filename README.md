@@ -2,7 +2,7 @@
 
 
 <div align="center">
-  <img src="./bi17zr.png" width="300">
+  <img src="./bi17zr.png" width="3000">
   <br>
 </div>
 
