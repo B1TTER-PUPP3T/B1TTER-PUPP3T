@@ -1,7 +1,7 @@
 
 
 <div align="center">
-  <img src="./bi17zr-removebg-preview (1).png" width="3000">
+  <img src="./bi17zr.png" width="3000">
 
   <br>
   
