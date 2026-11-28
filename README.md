@@ -28,13 +28,10 @@ $$
 
 <br>
 
-<sub>✧ EVERY OTHER DAY IN WANDERING ✧</sub>
+<sub>✧ GONNA LOVE YOU SO ✧</sub>
 
 <br><br>
 
-<img src="./b9358a6bc9faddb1fc67fa8956a3581d-removebg-preview.png" width="65%">
-
-<br>
 
 ☾ ─────── ୨ৎ ─────── ☽
 
