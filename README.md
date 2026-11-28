@@ -17,9 +17,9 @@ $$
 $$
 
 $$
-\color{#C4B5FD}{\text{𓎠 text}}
+\color{#C4B5FD}{\text{𓎠 i swear a lot}}
 \quad
-\color{#A9B9E8}{\text{text}}
+\color{#A9B9E8}{\text{ c+h w2i}}
 \quad
 \color{#E4A9D5}{\text{15ʸᵒ}}
 \quad
@@ -37,13 +37,13 @@ $$
 
 <br>
 
-<a href="#about-me">𓆩 ABOUT 𓆪</a>
+<a href="#more">𓆩 more 𓆪</a>
 ⠀⠀
-<a href="#interests">𓆩 INTERESTS 𓆪</a>
+<a href="#comint">𓆩 coming 𓆪</a>
 ⠀⠀
-<a href="#board">𓆩 BOARD 𓆪</a>
+<a href="#soon">𓆩 soon 𓆪</a>
 ⠀⠀
-<a href="#projects">𓆩 PROJECTS 𓆪</a>
+<a href="#enough">𓆩 enough 𓆪</a>
 
 <br>
 
