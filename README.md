@@ -68,7 +68,7 @@ $$
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=16&duration=3500&pause=1200&color=A9B9E8&center=true&vCenter=true&width=750&lines=I+see+your+blue+eyes+every+time+I+close+mine.;You+make+it+hard+to+see.;Where+I+belong+to+when+I%E2%80%99m+not+around+you%3F;It%E2%80%99s+like+I%E2%80%99m+not+with+me." alt="Typing SVG">
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=20&duration=3500&pause=1200&color=A9B9E8&center=true&vCenter=true&width=750&lines=I+see+your+blue+eyes+every+time+I+close+mine.;You+make+it+hard+to+see.;Where+I+belong+to+when+I%E2%80%99m+not+around+you%3F;It%E2%80%99s+like+I%E2%80%99m+not+with+me." alt="Typing SVG">
 </a>
 
 </div>
