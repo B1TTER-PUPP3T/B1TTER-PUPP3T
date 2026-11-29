@@ -21,7 +21,7 @@ $$
 \quad
 \color{#A9B9E8}{\text{ c+h w2i}}
 \quad
-\color{#E4A9D5}{\text{15ʸᵒ}}
+\color{#E4A9D5}{\text{16ʸᵒ}}
 \quad
 \color{#A78BFA}{\text{wanderer irl ⨾}}
 $$
