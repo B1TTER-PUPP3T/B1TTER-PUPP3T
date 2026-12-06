@@ -74,4 +74,4 @@ $$
 </div>
 
 
-<img src="Screenshot 2026-12-06 115353.png" width="100%">
+<img src="./115353.png" width="100%">
