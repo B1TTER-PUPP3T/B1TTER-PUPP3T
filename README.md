@@ -77,9 +77,11 @@ $$
 <br>
 
 $$
-\color{#C4B5FD}{\text{𓎠 mentions}}
+\color{#C4B5FD}{\text{𓎠 mentions: }}
 $$
 
-<img src="./Screenshot 2026-12-08 185207.png" width="50%">
+<img src="./Screenshot 2026-12-08 185207.png" width="50%">  $$
+\color{#C4B5FD}{\text{𓎠 thank u  }}
+$$
 
 
