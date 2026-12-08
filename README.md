@@ -1,4 +1,4 @@
-<img src="./Screenshot 2026-12-08 185207.png" width="50%">  
+<img src="./Screenshot 2026-12-08 185207.png" width="70%">  
 
 
 <div align="center">
