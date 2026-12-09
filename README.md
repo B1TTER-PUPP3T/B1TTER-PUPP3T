@@ -24,7 +24,7 @@ $$
 \quad
 \color{#E4A9D5}{\text{16ʸᵒ}}
 \quad
-\color{#A78BFA}{\text{suo & mikey irl ⨾}}
+\color{#A78BFA}{\text{suo n mikey irl ⨾}}
 $$
 
 <br>
