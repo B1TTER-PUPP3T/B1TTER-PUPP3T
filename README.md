@@ -81,16 +81,16 @@ $$
 
 <div align="center">
 
-<a href="LINK_HERE">Vel</a><br>
+<a href="https://github.com/M4D-L0V3">Vel</a><br>
 <a href="https://github.com/Takanobule">Gel</a><br>
-<a href="LINK_HERE">Nishi/Ume</a>
-<a href="LINK_HERE">Zavi</a><br>
-<a href="LINK_HERE">Zera</a><br>
-<a href="LINK_HERE">Bri</a>
-<a href="LINK_HERE">Seb</a>
-<a href="LINK_HERE">Diana</a>
-<a href="LINK_HERE">Suga</a>
-<a href="LINK_HERE">Suga</a>
+<a href="https://github.com/PhainonKASLANA">Nishi/Ume</a>
+<a href="https://github.com/burningsins">Zavi</a><br>
+<a href="https://github.com/Akitoyota">Zera</a><br>
+<a href="https://github.com/kazutorawr">Bri</a>
+<a href="https://github.com/sebkrta">Seb</a>
+<a href="https://github.com/DlLUC">Diana</a>
+<a href="https://github.com/bugalucks">Suga</a>
+
 
 
 </div>
