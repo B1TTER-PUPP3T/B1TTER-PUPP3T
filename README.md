@@ -76,6 +76,28 @@ $$
 
 
 
+<details>
+<summary>honorable friends</summary>
+
+<div align="center">
+
+<a href="LINK_HERE">Vel</a><br>
+<a href="(https://github.com/Takanobule)">Gel</a><br>
+<a href="LINK_HERE">Nishi/Ume</a>
+<a href="LINK_HERE">Zavi</a><br>
+<a href="LINK_HERE">Zera</a><br>
+<a href="LINK_HERE">Bri</a>
+<a href="LINK_HERE">Seb</a>
+<a href="LINK_HERE">Diana</a>
+<a href="LINK_HERE">Suga</a>
+<a href="LINK_HERE">Suga</a>
+
+
+</div>
+</details>
+
+
+
 
 
 
