@@ -82,7 +82,7 @@ $$
 <div align="center">
 
 <a href="LINK_HERE">Vel</a><br>
-<a href="(https://github.com/Takanobule)">Gel</a><br>
+<a href="https://github.com/Takanobule">Gel</a><br>
 <a href="LINK_HERE">Nishi/Ume</a>
 <a href="LINK_HERE">Zavi</a><br>
 <a href="LINK_HERE">Zera</a><br>
