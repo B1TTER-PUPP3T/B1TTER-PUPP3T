@@ -14,7 +14,7 @@ $$
 \quad
 \color{#A9B9E8}{\text{𓂂 he him}}
 \quad
-\color{#8B91D8}{\text{⸺ intj}}
+\color{#8B91D8}{\text{⸺ infj}}
 $$
 
 $$
