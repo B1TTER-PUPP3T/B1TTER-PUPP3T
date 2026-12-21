@@ -12,7 +12,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=12&duration=3500&pause=1200&color=C052C7&center=true&vCenter=true&width=750&lines=I+see+your+blue+eyes+every+time+I+close+mine.;You+make+it+hard+to+see.;Where+I+belong+to+when+I%E2%80%99m+not+around+you%3F;It%E2%80%99s+like+I%E2%80%99m+not+with+me." alt="Typing SVG">
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=19&duration=3500&pause=1200&color=C052C7&center=true&vCenter=true&width=750&lines=I+see+your+blue+eyes+every+time+I+close+mine.;You+make+it+hard+to+see.;Where+I+belong+to+when+I%E2%80%99m+not+around+you%3F;It%E2%80%99s+like+I%E2%80%99m+not+with+me." alt="Typing SVG">
 </a>
 
 <img width="450" height="80" alt="image" src="https://github.com/user-attachments/assets/3cd7b813-d11d-4d3a-94eb-2bd2e205ea87" />
