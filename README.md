@@ -36,7 +36,7 @@ $$
 \quad
 \color{#FFC0E6}{\text{16ʸᵒ}}
 \quad
-\color{#C052C7}{\text{suo n mikey irl ⨾}}
+\color{#C052C7}{\text{suo kin ⨾}}
 $$
 
 <br>
