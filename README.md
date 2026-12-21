@@ -30,7 +30,7 @@ $$
 $$
 
 $$
-\color{#DE72CE}{\text{𓎠 i swear a lot}}
+\color{#DE72CE}{\text{𓎠 i swear often}}
 \quad
 \color{#F49BD8}{\text{ c+h w2i}}
 \quad
