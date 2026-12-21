@@ -41,7 +41,7 @@ $$
 
 <br>
 
-<sub>✧ GONNA LOVE YOU SO ✧</sub>
+<sub>✧ everybody wants to rule the world. ✧</sub>
 
 <br><br>
 
