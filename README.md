@@ -43,7 +43,7 @@ $$
 
 <sub>✧ everybody wants to rule the world. ✧</sub>
 
-<br><br>
+<br>
 
 $$
 \color{#4B0082}{\text{♡ ─────── ୨ৎ ─────── ♡}}
