@@ -12,7 +12,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=12&duration=3500&pause=1200&color=A9B9E8&center=true&vCenter=true&width=750&lines=I+see+your+blue+eyes+every+time+I+close+mine.;You+make+it+hard+to+see.;Where+I+belong+to+when+I%E2%80%99m+not+around+you%3F;It%E2%80%99s+like+I%E2%80%99m+not+with+me." alt="Typing SVG">
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=12&duration=3500&pause=1200&color=C052C7&center=true&vCenter=true&width=750&lines=I+see+your+blue+eyes+every+time+I+close+mine.;You+make+it+hard+to+see.;Where+I+belong+to+when+I%E2%80%99m+not+around+you%3F;It%E2%80%99s+like+I%E2%80%99m+not+with+me." alt="Typing SVG">
 </a>
 
 <img width="450" height="80" alt="image" src="https://github.com/user-attachments/assets/3cd7b813-d11d-4d3a-94eb-2bd2e205ea87" />
@@ -20,23 +20,23 @@
 <br>
 
 $$
-\color{#A78BFA}{\text{𓏵 ﹒ fuyon}}
+\color{#4B0082}{\text{𓏵 ﹒ fuyon}}
 \quad
-\color{#E4A9D5}{\text{╱ kie}}
+\color{#7027A0}{\text{╱ kie}}
 \quad
-\color{#A9B9E8}{\text{𓂂 he him}}
+\color{#963EB5}{\text{𓂂 he him}}
 \quad
-\color{#8B91D8}{\text{⸺ infj}}
+\color{#C052C7}{\text{⸺ infj}}
 $$
 
 $$
-\color{#C4B5FD}{\text{𓎠 i swear a lot}}
+\color{#DE72CE}{\text{𓎠 i swear a lot}}
 \quad
-\color{#A9B9E8}{\text{ c+h w2i}}
+\color{#F49BD8}{\text{ c+h w2i}}
 \quad
-\color{#E4A9D5}{\text{16ʸᵒ}}
+\color{#FFC0E6}{\text{16ʸᵒ}}
 \quad
-\color{#A78BFA}{\text{suo n mikey irl ⨾}}
+\color{#C052C7}{\text{suo n mikey irl ⨾}}
 $$
 
 <br>
