@@ -51,16 +51,6 @@ $$
 
 <br>
 
-<a href="#more">𓆩 more 𓆪</a>
-⠀⠀
-<a href="#comint">𓆩 coming 𓆪</a>
-⠀⠀
-<a href="#soon">𓆩 soon 𓆪</a>
-⠀⠀
-<a href="#enough">𓆩 enough 𓆪</a>
-
-<br>
-
 $$
 \color{#A78BFA}{\text{you}}
 \quad
