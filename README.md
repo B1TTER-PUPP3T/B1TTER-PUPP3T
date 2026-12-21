@@ -84,11 +84,17 @@ $$
 <a href="https://github.com/M4D-L0V3">Vel</a><br>
 <a href="https://github.com/Takanobule">Gel</a><br>
 <a href="https://github.com/PhainonKASLANA">Nishi/Ume</a>
+<br>
 <a href="https://github.com/burningsins">Zavi</a><br>
 <a href="https://github.com/Akitoyota">Zera</a><br>
 <a href="https://github.com/kazutorawr">Bri</a>
-<a href="https://github.com/sebkrta">Seb</a>
-<a href="https://github.com/DlLUC">Diana</a>
+<br>
+<a 
+href="https://github.com/sebkrta">Seb</a>
+<br>
+<a 
+href="https://github.com/DlLUC">Diana</a>
+<br>
 <a href="https://github.com/bugalucks">Suga</a>
 
 
