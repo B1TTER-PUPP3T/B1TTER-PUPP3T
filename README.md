@@ -42,7 +42,7 @@ $$
 
 <br>
 
-<sub>✧ everybody wants to rule the world. ✧</sub>
+<sub>✧ the world is in your hands, ✧</sub>
 
 <br>
 
