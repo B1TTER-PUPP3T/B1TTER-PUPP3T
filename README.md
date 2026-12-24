@@ -1,4 +1,4 @@
-<img width="700" height="45" alt="9bc56bf8-2520-485f-b0c7-29ec986a46ab" src="https://github.com/user-attachments/assets/e1d2742c-b1d6-46e8-9446-0d7ea05bb2e1" />
+
 
 
 <div align="center">
@@ -13,31 +13,37 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=19&duration=3500&pause=1200&color=C052C7&center=true&vCenter=true&width=750&lines=I+see+your+blue+eyes+every+time+I+close+mine.;You+make+it+hard+to+see.;Where+I+belong+to+when+I%E2%80%99m+not+around+you%3F;It%E2%80%99s+like+I%E2%80%99m+not+with+me." alt="Typing SVG">
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=19&duration=3500&pause=1200&color=806747&center=true&vCenter=true&width=750&lines=I+see+your+blue+eyes+every+time+I+close+mine.;You+make+it+hard+to+see.;Where+I+belong+to+when+I%E2%80%99m+not+around+you%3F;It%E2%80%99s+like+I%E2%80%99m+not+with+me." alt="Typing SVG">
 </a>
 
-<img width="450" height="80" alt="image" src="https://github.com/user-attachments/assets/3cd7b813-d11d-4d3a-94eb-2bd2e205ea87" />
+<div align="center">
+  
+<img width="200" height="200" alt="8c2699878f558fe543295a7a53beb2c7" src="https://github.com/user-attachments/assets/7b8f377a-ee5b-4c42-b322-f39dcf1c0e9e" />
+</a>
+
+<div align="center">
+
 
 <br>
 
 $$
-\color{#4B0082}{\text{𓏵 ﹒ fuyon}}
+\color{#FFF9E8}{\text{𓏵 ﹒ fuyon}}
 \quad
-\color{#7027A0}{\text{╱ kie}}
+\color{#E8D9B5}{\text{╱ kie}}
 \quad
-\color{#963EB5}{\text{𓂂 he him}}
+\color{#C8B58D}{\text{𓂂 he him}}
 \quad
-\color{#C052C7}{\text{⸺ infj}}
+\color{#A58B65}{\text{⸺ infj}}
 $$
 
 $$
-\color{#DE72CE}{\text{𓎠 i swear often}}
+\color{#806747}{\text{𓎠 i swear often}}
 \quad
-\color{#F49BD8}{\text{ c+h w2i}}
+\color{#60482F}{\text{ c+h w2i}}
 \quad
-\color{#FFC0E6}{\text{16ʸᵒ}}
+\color{#493421}{\text{16ʸᵒ}}
 \quad
-\color{#C052C7}{\text{suo kin ⨾}}
+\color{#29221C}{\text{suo kin ⨾}}
 $$
 
 <br>
@@ -47,19 +53,19 @@ $$
 <br>
 
 $$
-\color{#4B0082}{\text{♡ ─────── ୨ৎ ─────── ♡}}
+\color{#806747}{\text{♡ ─────── ୨ৎ ─────── ♡}}
 $$
 
 <br>
 
 $$
-\color{#A78BFA}{\text{you}}
+\color{#806747}{\text{elegance}}
 \quad
-\color{#E4A9D5}{\text{drive}}
+\color{#60482F}{\text{veiled}}
 \quad
-\color{#A9B9E8}{\text{me}}
+\color{#493421}{\text{in quiet}}
 \quad
-\color{#8B91D8}{\text{crazy}}
+\color{#29221C}{\text{menace.}}
 $$
 
 
