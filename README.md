@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img width="1000" height="1000" alt="8c25bf73d60d4a50180fe1ac462ba6d8 (1)" src="3ab177d1-3e67-4a6f-b73b-b394abd436b0.png" />
+<img width="700" height="700" alt="8c25bf73d60d4a50180fe1ac462ba6d8 (1)" src="3ab177d1-3e67-4a6f-b73b-b394abd436b0.png" />
 
 <a href="https://github.com/SU0-HAY4T0">♡</a><br>
 
