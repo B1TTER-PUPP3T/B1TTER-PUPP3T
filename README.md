@@ -8,7 +8,68 @@
 <a href="https://github.com/SU0-HAY4T0">♡</a><br>
 
 
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/d5b44522-8b57-412f-88f8-02cfa10036f4" />
+
+
 <br>
+
+<b>friend</b>　 <b>clips</b>
+
+
+
+<br><br>
+
+<details>
+<summary>info</summary>
+
+- No, I'm not gay! He is!] AAAAAAHHHHHHHHHHHHHHHH = gel
+
+- To [Ka kuto si izana] boi
+To [Ka kuto si izana] my dog is guarding my changing room
+[Ka kuto si izana] whispers: Arf arf = gel
+
+- Simononon,, sign tree🎄] Pa…..pah…… = zera
+
+- Kacchan] BAKKAAAAA dattebayo
+[little baby] baaaka boii
+[Kacchan] Oi oi oi = zera
+
+- natsukiiii || I make CUPCAKES] thinks: U-ure scary..... = natsu
+
+- clowning around] whispers: Gg frickin eas[clowning around] whispers: Firkin easy = zera
+
+im too lazy to add the others bruh im SORRY
+
+</details>
+
+</td>
+</tr>
+</table>
+
+
+<br>
+
+<td width="50%" align="center" valign="top">
+
+<table>
+<tr>
+<td width="50%">
+<img width="100" height="100" alt="8507fbeed3955b14271a0a6aef6d9b2e jpg" src="https://github.com/user-attachments/assets/aa86a264-7164-4b4b-b1de-72d56802e553" />
+</td>
+</td>
+</tr>
+</table>
+
+<br>
+
+
+
+</td>
+
 
 <div align="center">
 
