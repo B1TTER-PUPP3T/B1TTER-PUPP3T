@@ -94,7 +94,7 @@ $$
 \quad
 \color{#C8B58D}{\text{𓂂 he him}}
 \quad
-\color{#A58B65}{\text{⸺ infj}}
+\color{#A58B65}{\text{⸺ intp}}
 $$
 
 $$
@@ -104,7 +104,7 @@ $$
 \quad
 \color{#493421}{\text{16ʸᵒ}}
 \quad
-\color{#29221C}{\text{suo kin ⨾}}
+\color{#29221C}{\text{rayne kin ⨾}}
 $$
 
 <br>
