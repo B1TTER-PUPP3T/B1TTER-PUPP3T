@@ -44,6 +44,9 @@ To [Ka kuto si izana] my dog is guarding my changing room
 
 im too lazy to add the others bruh im SORRY
 
+<img width="640" height="525" alt="bf04470d11b74845e1cb961727df661f" src="https://github.com/user-attachments/assets/4d46dd3e-470f-4c39-8224-72d5de8cde8b" />
+
+
 </details>
 
 </td>
