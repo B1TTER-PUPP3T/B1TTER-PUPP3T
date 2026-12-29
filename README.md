@@ -97,7 +97,7 @@ $$
 \quad
 \color{#C8B58D}{\text{𓂂 he him}}
 \quad
-\color{#A58B65}{\text{⸺ intp}}
+\color{#A58B65}{\text{⸺ istp}}
 $$
 
 $$
